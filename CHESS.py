@@ -30,7 +30,7 @@ def place_piece(canvas, piece_type, row, col, square_size):
 root = tk.Tk()
 root.title("Schachspiel")
                                                     # Canvas erstellen und Schachbrett zeichnen
-canvas = tk.Canvas(root, width=400, height=400)
+canvas = tk.Canvas(root, width=400, height=500)
 canvas.pack()
                                                     # Größe jedes Schachbrettfelds in Pixel
 square_size = 50
@@ -125,4 +125,5 @@ canvas.bind("<Button-1>", handle_click)
 draw_board(canvas, square_size)
                                                     # Fenster starten
 root.mainloop()
+
 
